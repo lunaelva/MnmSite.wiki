@@ -1,1 +1,1 @@
-Welcome to the MnmSite wiki!
+M&M 스터디용 github
